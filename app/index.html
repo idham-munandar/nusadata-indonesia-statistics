@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NusaData — Indonesia in Numbers</title>
+<meta name="description" content="NusaData: an explorer of Indonesia's national statistics — population, economy, work and society, with charts and sourced figures.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">
+    <span class="brand-mark">N</span>
+    <span class="brand-text"><strong>NusaData</strong><small>Indonesia in Numbers</small></span>
+  </a>
+  <h1 id="page-title">Overview</h1>
+</header>
+<nav class="nav" aria-label="Main">
+  <a href="#/"><span class="nav-icon">▦</span>Overview</a>
+  <a href="#/population"><span class="nav-icon">●</span>Population</a>
+  <a href="#/economy"><span class="nav-icon">▲</span>Economy</a>
+  <a href="#/social"><span class="nav-icon">◆</span>Work &amp; society</a>
+  <a href="#/explorer"><span class="nav-icon">★</span>Explorer</a>
+</nav>
+<main id="main"></main>
+<footer class="footer">
+  <p><strong>NusaData</strong> is an independent statistics explorer. Figures are compiled from
+  BPS – Statistics Indonesia releases and are labelled with their source and reference period on every panel.</p>
+  <p>Built as a fully offline static site: every chart is drawn from data files shipped with the page.</p>
+</footer>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
